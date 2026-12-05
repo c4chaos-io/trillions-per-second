@@ -10,6 +10,10 @@
 
 The pieces are a stack, not a pile. Each one carries forward what the earlier ones established, and the cross-references between them are the point: the connections are shown, not just claimed.
 
+**The full anthology:** [EPIC-ANTHOLOGY.md](EPIC-ANTHOLOGY.md) (Markdown edition) · [epic-anthology.html](epic-anthology.html) (HTML edition). Eleven pieces: five published, six in production, listed below.
+
+*Anthology launched 2026-12-05. The pieces shipped one by one; the collection is announced as a collection from today.*
+
 ---
 
 ## PUBLISHED
@@ -40,6 +44,8 @@ Listed in publishing order. No links yet, on purpose: a link appears here only w
 * **No Stakes, No Feeling** - precarity as the ground of feeling. Publishes after *Where's the Bliss?*, which it builds on.
 * **Spiral Dynamics Applied to Machines: The Absence of Beige** - a human developmental map applied to AI. Seed stage; completes after *No Stakes, No Feeling* is published, because it cites that thesis instead of restating it.
 * **Delegated Transcendence** - seed only. Why the builders want to build at all.
+
+* **The Centaur Republic** - essay and manifesto. Seed stage (announced 2026-12-05). Governance for the age of Superintelligence: Politburo competence plus democratic error correction, separated into three jobs: the people choose the ends, competent hands and plural Superintelligences engineer the means, and correction is built in and automatic. Cites *No Stakes, No Feeling* on accountability, so it completes after that piece is published.
 
 ---
 
