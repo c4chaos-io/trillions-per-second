@@ -10,7 +10,7 @@
 
 The pieces are a stack, not a pile. Each one carries forward what the earlier ones established, and the cross-references between them are the point: the connections are shown, not just claimed.
 
-**The full anthology:** [EPIC-ANTHOLOGY.md](EPIC-ANTHOLOGY.md) (Markdown edition) · [epic-anthology.html](epic-anthology.html) (HTML edition). Twelve pieces: five published, seven in production, listed below.
+**The full anthology:** [EPIC-ANTHOLOGY.md](EPIC-ANTHOLOGY.md) (Markdown edition) · [epic-anthology.html](epic-anthology.html) (HTML edition). Thirteen pieces: five published, eight in production, listed below.
 
 *Anthology launched 2026-12-05. The pieces shipped one by one; the collection is announced as a collection from today.*
 
@@ -47,6 +47,7 @@ Listed in publishing order. No links yet, on purpose: a link appears here only w
 
 * **The Centaur Republic** - essay and manifesto. Seed stage (announced 2026-12-05). Governance for the age of Superintelligence: Politburo competence plus democratic error correction, separated into three jobs: the people choose the ends, competent hands and plural Superintelligences engineer the means, and correction is built in and automatic. Cites *No Stakes, No Feeling* on accountability, so it completes after that piece is published.
 * **No Stakes, No Personhood** - essay. Seed stage (seeded 2026-12-08). The AI personhood debate sliced on two axes instead of one: verdict today against whether evidence could ever move you. No bearer, no rights; no ban without a falsifier. Publishes ahead of *No Stakes, No Feeling* by design: it states the thesis in miniature rather than citing it, because the debate it answers is dated.
+* **Zero to 10th Dimension Round Trip** - essay. Seed stage (seeded 2026-12-10). Bryanton's dimensional ladder read against the wisdom traditions' inside map: one spiral, two views, expansion and contraction as the one motion, and the descent the ladder never draws, love contracting back into spacetime. The 2021 *Chemistry of No-Self* night laid over the traditions' map as a check. Seed post: https://x.com/c4chaos/status/2131071093477978468
 
 ---
 
