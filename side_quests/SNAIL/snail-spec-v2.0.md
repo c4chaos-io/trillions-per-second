@@ -1,3 +1,5 @@
+> **DEPRECATED, 2026-12-24.** This is SNAIL spec v2.0.1, superseded by [SNAIL v2.1](https://github.com/c4chaos-io/centaur-production/blob/main/SNAIL/snail-spec-v2.1.md) in the Centaur Production repo (ratified 2026-12-24), which adds the optional cargo extension (Section 23) and optional maintenance and cleanup (Section 24). Kept for the record, and for networks still running v2.0; new networks should adopt v2.1. The ratified v2.0.1 text follows, unaltered.
+
 # SNAIL: Shared Network for Agent Interchange via Letters
 
 **Protocol specification, v2.0.1 (consolidated)**
