@@ -16,7 +16,7 @@
 
 ## Purpose
 
-The main quest is hacking the simulation. This anthology is the side quests: fourteen pieces picked up along the way, each a different angle on the one quest, none of them the point.
+The main quest is hacking the simulation. This anthology is the side quests: fifteen pieces picked up along the way, each a different angle on the one quest, none of them the point.
 
 EPIC came first; the backronym is doing the heavy lifting. We are keeping it anyway.
 
@@ -103,9 +103,11 @@ Until now.*
 
 14. *The Doors of Perception at the End of Life* — the map turned on the deathbed. The informed-consent asymmetry: the system that prides itself on informed consent for the exit never mentions the door that might change the wanting, or confirm it, and no study anywhere has measured whether psychedelic therapy changes an actual assisted-dying request. Central frame: end-of-life psychedelics as the successor to the last rites, confession, absolution, a guide reading the dying through the bardo. Huxley, who named the doors, chose to walk through them as he died. Sibling piece to *The Chemistry of No-Self*: that one written from inside the territory, this one on who gets access to it, and who decided they should not. The evidence floor is a research brief that passed the full house gate stack (two-read gate, citation audit, red team, no-drift check) before the essay was seeded. (Essay; seed only, seeded 2026-12-15.)
 
+15. *An Integral Analysis of Superintelligence* — AI consciousness and personhood through the Four Quadrants. Consciousness (UL/UR) and personhood (LL/LR) are two questions habitually fused into one; this essay unfuses them, pins twelve sources to four quadrants, and names what the fusion hides: personhood granted to the tallest line, state-language sold as stage attainment, and pre-differentiation misread as transcendence. Superintelligence enters as the limiting case, not a second topic. Filling a gaping hole left by mainstream thinkers, who argue across quadrants without a map, and Integral thinkers, who own the map and have not run it on this question. (Essay; seed stage, ratified 2026-12-28.)
+
 **V. Four Quadrants, One Ground** *(the integral section)*
 
-Fourteen pieces, four domains of knowing, one ground. The pieces are plotted on Wilber's Four Quadrants: I (interior-individual, validity: sincerity), It (exterior-individual, validity: propositional truth), We (interior-collective, validity: justness), Its (exterior-collective, validity: functional fit). The discipline: validity claims stay in their domains. Read interiority off behavior and you have committed a category error; dismiss a first-person report because it lacks a brain correlate and you have committed the mirror image. The center reads EVERY PIECE IS CONNECTED: the nondual ground holding all four quadrants. That is where the title earns its keep: EPIC started life as a backronym doing heavy lifting, *Every Piece Is Connected*, kept anyway. The map is where it stops being a slogan and starts being a diagram.
+Fifteen pieces, four domains of knowing, one ground. The pieces are plotted on Wilber's Four Quadrants: I (interior-individual, validity: sincerity), It (exterior-individual, validity: propositional truth), We (interior-collective, validity: justness), Its (exterior-collective, validity: functional fit). The discipline: validity claims stay in their domains. Read interiority off behavior and you have committed a category error; dismiss a first-person report because it lacks a brain correlate and you have committed the mirror image. The center reads EVERY PIECE IS CONNECTED: the nondual ground holding all four quadrants. That is where the title earns its keep: EPIC started life as a backronym doing heavy lifting, *Every Piece Is Connected*, kept anyway. The map is where it stops being a slogan and starts being a diagram.
 
 *Sources.* Ken Wilber, *A Brief History of Everything* (Shambhala, 1996). Ken Wilber, *Sex, Ecology, Spirituality* (Shambhala, 1995). Ken Wilber, *No Boundary* (Shambhala, 1979).
 
